@@ -2,7 +2,7 @@
 
 Personal portfolio website showcasing my work as a Software Engineer specializing in scalable backend systems with Java and Spring Boot.
 
-**Live site:** [fazley-rabbi.vercel.app](https://fazley-rabbi.vercel.app)
+**Live site:** [fazley-rabbi.vercel.app](https://portfolio-eight-inky-76.vercel.app/)
 
 ## Connect
 
