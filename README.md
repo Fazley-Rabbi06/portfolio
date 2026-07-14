@@ -1,36 +1,98 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Fazley Rabbi — Portfolio
+
+Personal portfolio website showcasing my work as a Software Engineer specializing in scalable backend systems with Java and Spring Boot.
+
+**Live site:** [fazley-rabbi.vercel.app](https://fazley-rabbi.vercel.app)
+
+## Connect
+
+| | |
+|---|---|
+| **LinkedIn** | [linkedin.com/in/fazley-rabbi06](https://linkedin.com/in/fazley-rabbi06) |
+| **GitHub** | [github.com/Fazley-Rabbi06](https://github.com/Fazley-Rabbi06) |
+| **LeetCode** | [leetcode.com/u/fazley-rabbi](https://leetcode.com/u/fazley-rabbi) |
+| **Email** | [rabbifazaly@gmail.com](mailto:rabbifazaly@gmail.com) |
+
+## Features
+
+- Interactive 3D particle background built with Three.js
+- Scroll-triggered fade-in animations using Intersection Observer
+- Spotlight effect that follows the cursor on desktop
+- Fully responsive layout with a mobile navigation menu
+- Optimized mobile experience — reduced particles, no mouse tracking, no spotlight
+- SEO-ready metadata and Open Graph tags
+
+## Tech Stack
+
+| Layer | Technology |
+|-------|------------|
+| Framework | Next.js 14 (App Router) |
+| Language | TypeScript |
+| Styling | Tailwind CSS |
+| 3D Graphics | Three.js |
+| Font | Inter (Google Fonts) |
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+git clone https://github.com/Fazley-Rabbi06/fazley-portfolio.git
+cd fazley-portfolio
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Description |
+|---------|-------------|
+| `npm run dev` | Start development server |
+| `npm run build` | Create a production build |
+| `npm run start` | Serve the production build |
+| `npm run lint` | Run ESLint |
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+fazley-portfolio/
+├── public/
+│   ├── profile.jpg
+│   └── Resume-Fazley-Rabbi.pdf
+├── src/
+│   ├── app/
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   ├── globals.css
+│   │   └── fonts/
+│   └── components/
+│       └── ThreeBackground.tsx
+├── tailwind.config.ts
+├── next.config.mjs
+└── package.json
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Sections
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. **Hero** — Name, title, and call-to-action buttons
+2. **About** — Bio and profile photo
+3. **Skills** — Technical skills organized by category
+4. **Experience** — Work history at eGeneration PLC, REVE Systems, and BJIT Group
+5. **Projects** — Key projects with tech stack and highlights
+6. **Education & Certifications** — BSc from BUP and professional certifications
+7. **Competitive Programming** — LeetCode stats
+8. **Contact** — Email and social links
 
-## Deploy on Vercel
+## Deployment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The easiest way to deploy is on [Vercel](https://vercel.com):
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npx vercel
+```
+
+Or push to GitHub and connect the repository to Vercel for automatic deployments on every push.
+
+## License
+
+This project is personal and not open for contributions.
